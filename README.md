@@ -34,13 +34,7 @@ npm run dev
 
 The dev server starts at `http://localhost:5173` with hot module replacement.
 
-### Build for Production
-
-```bash
-cd frontend
-npm run build
-npm run preview
-```
+This is a fun side project meant to run locally. No deployment pipeline, no production build needed -- just clone it, start the dev server, and generate some names.
 
 ## Tech Stack
 
@@ -71,4 +65,4 @@ See `CLAUDE.md` for the full project map and AI agent instructions.
 
 ## License
 
-Private repository.
+MIT
